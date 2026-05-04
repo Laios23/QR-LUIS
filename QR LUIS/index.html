@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario Contacto QR</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+
+<h2 class="text-center">Formulario de Contacto con QR</h2>
+
+<div class="card p-3">
+<input class="form-control mb-2" id="nombre" placeholder="Nombre Completo">
+<input class="form-control mb-2" id="telefono" placeholder="Teléfono">
+<input class="form-control mb-2" id="email" placeholder="Email">
+<input class="form-control mb-2" id="empresa" placeholder="Empresa">
+
+<button class="btn btn-primary" onclick="generarQR()">Generar QR</button>
+</div>
+
+<div class="text-center mt-4">
+<div id="qr"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
